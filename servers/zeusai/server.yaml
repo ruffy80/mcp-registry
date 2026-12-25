@@ -1,0 +1,17 @@
+name: zeusai
+type: remote
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - seo
+    - ai-search
+    - security-audit
+    - remote
+about:
+  title: ZeusAI
+  description: Free website AI-search readiness and security audit for agents — checks llms.txt, AI crawler access, schema and security headers, returns a public score with signed Proof-of-Fix receipts. 28 MCP tools; deep audit $49 and monitoring $49/mo on zeusai.pro.
+  icon: https://zeusai.pro/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://zeusai.pro/api/mcp
